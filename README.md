@@ -12,6 +12,12 @@ Also see [TurtleTAK](https://github.com/SECT0101/TurtleTAK) for TAK on the same 
 
 ---
 
+## On the TAK map
+
+<p align="center"><img src="docs/atak-turtlemesh.jpg" width="49%" alt="ATAK: TURTLE-MESH and its mesh nodes with node alerts in GeoChat (demo data)"> <img src="docs/wintak-turtlemesh.jpg" width="49%" alt="WinTAK: the same mesh nodes and node alerts in chat (demo data)"></p>
+
+ATAK (left) and WinTAK (right): the Hub and its Meshtastic nodes as team markers, and the new-node, low-battery and quiet-node warnings in GeoChat. Real ATAK and WinTAK with demo data.
+
 ## Payloads
 
 | Edition | Device | Version | Description |
